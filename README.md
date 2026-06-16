@@ -1,4 +1,4 @@
-Matheus Aurichio e João Victor Acioli
+Matheus Aurichio
 
 CREATE TABLE TBL_SESSAO (
     ID_SESSAO BIGINT PRIMARY KEY IDENTITY,

@@ -1,8 +1,11 @@
 package br.com.etechoracio.ingresso.service;
 
 import br.com.etechoracio.ingresso.dto.FilmeResponseDTO;
+import br.com.etechoracio.ingresso.dto.SessaoResponseDTO;
+import br.com.etechoracio.ingresso.entity.Sessao;
 import br.com.etechoracio.ingresso.enums.SimNaoEnum;
 import br.com.etechoracio.ingresso.mapper.FilmeMapper;
+import br.com.etechoracio.ingresso.mapper.SessaoMapper;
 import br.com.etechoracio.ingresso.repository.SessaoRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 
@@ -13,15 +16,15 @@ public class SessaoService {
     private SessaoRepository sessaoRepository;
 
     @Autowired
-    private FilmeMapper sessaoMapper;
+    private SessaoMapper sessaoMapper;
 
-    public List<FilmeResponseDTO> findAll() {
-        var filmes = sessaoRepository.findAll();
-        return sessaoMapper.toResponseDTOList(filmes);
+    public List<SessaoResponseDTO> findAll() {
+        var sessoes = sessaoRepository.findAll();
+        return sessaoMapper.toResponseDTOList(sessoes);
     }
 
-    public List<FilmeResponseDTO> findEmCartaz() {
-        var sessoes = sessaoRepository.findByEmCartaz(SimNaoEnum.S);
+    public List<SessaoResponseDTO> findEmCartaz() {
+        var sessoes = sessaoRepository.findById();
         return sessaoMapper.toResponseDTOList(sessoes);
     }
 }

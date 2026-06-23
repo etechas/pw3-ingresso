@@ -21,7 +21,8 @@ public class Sessao {
     private LocalDate data;
 
     @Column(name = "HORA_SE")
-    private LocalTime hora;
+    private java.time.LocalTime horaSe;
+
 
     @ManyToOne
     @JoinColumn(name = "ID_FILME")

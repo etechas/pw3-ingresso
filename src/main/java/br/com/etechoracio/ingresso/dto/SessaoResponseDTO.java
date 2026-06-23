@@ -4,7 +4,7 @@ import java.time.LocalTime;
 
 public record SessaoResponseDTO(
         String sala,
-        LocalTime hora,
+        LocalTime horaSe,
         Double preco
 ) {
 }

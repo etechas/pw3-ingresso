@@ -9,4 +9,5 @@ import java.util.List;
 @Mapper(componentModel = "spring")
 public interface FilmeMapper {
     List<FilmeResponseDTO> toResponseDTOList(List<Filme> entities);
+    FilmeResponseDTO toResponseDTO(Filme entity);
 }

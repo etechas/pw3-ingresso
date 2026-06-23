@@ -56,4 +56,5 @@ public class Filme {
     @Column(name = "CHK_EM_CARTAZ")
     private SimNaoEnum emCartaz;
 
+
 }

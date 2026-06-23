@@ -7,11 +7,12 @@ import lombok.Setter;
 import java.time.LocalDate;
 import java.time.LocalTime;
 
-@Table(name = "TBL_FILME")
+@Table(name = "TBL_SESSAO")
 @Getter
 @Setter
 @Entity
 public class Sessao {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ID_SESSAO")
@@ -31,5 +32,5 @@ public class Sessao {
 
     @ManyToOne
     @JoinColumn(name = "ID_FILME")
-    private Long Id_Filme;
+    private Filme Id_Filme;
 }

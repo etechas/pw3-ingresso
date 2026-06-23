@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 
 public record SessaoResponseDTO(
+
         Long id,
         LocalDate Data,
         LocalTime Hora,

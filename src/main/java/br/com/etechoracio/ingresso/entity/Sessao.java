@@ -32,6 +32,6 @@ public class Sessao {
 
     @ManyToOne
     @JoinColumn(name = "ID_FILME")
-    private Long filme;
+    private Filme filme;
 
 }

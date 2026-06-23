@@ -1,5 +1,6 @@
 package br.com.etechoracio.ingresso.controller;
 
+import br.com.etechoracio.ingresso.dto.FilmeResponseDTO;
 import br.com.etechoracio.ingresso.dto.SessaoResponseDTO;
 import br.com.etechoracio.ingresso.service.SessaoService;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -21,5 +22,10 @@ public class SessaoController {
     @GetMapping
     public List<SessaoResponseDTO> findAll(){
         return sessaoService.findAll();
+    }
+
+    @GetMapping("/filme/{id}")
+    public List<SessaoResponseDTO> findByFilme(){
+        return sessaoService.findByFilme(Filme);
     }
 }

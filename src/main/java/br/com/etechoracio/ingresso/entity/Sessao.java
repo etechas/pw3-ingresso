@@ -23,12 +23,17 @@ public class Sessao {
     @Column(name = "HORARIO")
     private LocalTime horario;
 
-    @ManyToOne
     @JoinColumn(name = "ID_FILME")
-    private Filme filme;
+    @Column(name = "ID_FILME")
+    private Long filmeId;
+
+    //@ManyToOne
+    //@JoinColumn(name = "ID_FILME")
+    //private Filme filme;
 
     @Column(name = "preco")
     private double preco;
+
     @Column(name = "sala")
     private String sala;
 }

@@ -8,5 +8,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.List;
 
 public interface SessaoRepository extends JpaRepository<Sessao, Long> {
-    List<Sessao> findAll(Long filmeId);
+    List<Sessao> findByFilmeId(Long filmeId);
+
 }

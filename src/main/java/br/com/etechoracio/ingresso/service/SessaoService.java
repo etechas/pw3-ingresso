@@ -14,8 +14,8 @@ public class SessaoService {
     @Autowired
     private SessaoRepository sessaoRepository;
 
-    public List<Sessao> findAll(Filme filme) {
-        return sessaoRepository.findAll(filme.getId());
+    public List<Sessao> findByFilmeId(Long filmeId) {
+        return sessaoRepository.findByFilmeId(filmeId);
 
     }
 }

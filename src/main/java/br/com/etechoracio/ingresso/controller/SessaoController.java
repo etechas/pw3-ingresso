@@ -18,9 +18,9 @@ public class SessaoController {
     @Autowired
     private SessaoService sessaoService;
 
-    @GetMapping
-    public List<Sessao> findAll()
+    @GetMapping("/{id_filme}")
+    public List<Sessao> findByFilmeId(Long id_filme)
     {
-        return sessaoService.findAll();
+        return sessaoService.findByFilmeId(id_filme);
     }
 }

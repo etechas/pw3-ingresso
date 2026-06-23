@@ -3,7 +3,7 @@ package br.com.etechoracio.ingresso.entity;
 import br.com.etechoracio.ingresso.enums.ClassificacaoIndicativaEnum;
 import br.com.etechoracio.ingresso.enums.CategoriaFilmeEnum;
 import br.com.etechoracio.ingresso.enums.SimNaoEnum;
-import jakarta.persistence.*;
+import jakarta.persistence.*; 
 import lombok.Getter;
 import lombok.Setter;
 
